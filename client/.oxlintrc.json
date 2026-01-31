@@ -3,7 +3,7 @@
   "plugins": null,
   "categories": {},
   "rules": {
-    "semi": "error"
+    "eqeqeq": "error",
   },
   "env": {
     "builtin": true

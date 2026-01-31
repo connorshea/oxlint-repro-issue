@@ -1,4 +1,4 @@
-function foo() {
-  // This should have a semicolon
-  console.log("Hello, world!")
+// This should have triple-equals.
+if (x == 42) {
+  console.log('foo');
 }
